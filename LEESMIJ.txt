@@ -1,4 +1,4 @@
-TTTrainerNL - prototype versie 0.17
+TTTrainerNL - prototype versie 0.18
 
 WAT DE APP IS
 Een planning voor trainers van TTV Belcrum. De app werkt op de computer en op de telefoon.
@@ -32,6 +32,10 @@ LET OP
 - Maak regelmatig een back-up. Gegevens in de browser kunnen verdwijnen als je browsergegevens wist.
 - De rolkeuze (Trainer / Beheerder) is nog geen beveiliging. Dat komt bij de online versie.
 - "Publiceren" en "Versiegeschiedenis" zijn nog onderdelen in opbouw.
+
+VERSIE 0.18
+- Planning laden kan alleen de beheerder. Dat doe je op de pagina Gegevens. Op het trainerdashboard staat geen uploadknop meer.
+- Let op: de keuze Trainer/Beheerder is geen wachtwoord. Wie het apparaat open heeft, kan naar Beheerder wisselen.
 
 VERSIE 0.17
 - Oefening toevoegen: het formulier heeft geen velden meer voor niveau en materiaal.
