@@ -1,0 +1,68 @@
+TTTrainerNL - testen op je telefoon
+
+Er zijn drie manieren om de app op je telefoon te testen. Ze verschillen in hoeveel ze op de echte
+gebruikssituatie lijken. Begin met C als je wilt zien of het werkt, en kies daarna B voor de echte test.
+
+A. SNEL CONTROLEREN OP DE COMPUTER (geen telefoon nodig)
+Open de app in Chrome op de computer, druk op F12, daarna Ctrl+Shift+M (Mac: Cmd+Shift+M).
+Kies bovenaan een telefoon, bijvoorbeeld "iPhone 14". Dit laat de indeling zien, maar het is geen
+echte telefoon. Offline werken en installeren zijn hier niet te testen.
+
+B. ECHT TESTEN: ONLINE ZETTEN VIA GITHUB PAGES (aanbevolen, gratis)
+1. Maak een gratis account op github.com.
+2. Klik op "New" om een nieuwe repository te maken. Noem hem bijvoorbeeld "tttrainernl".
+   Kies "Public" (een publieke repository is gratis te publiceren).
+3. Open de repository en klik op "Add file" > "Upload files".
+4. Sleep de INHOUD van de map TTTrainerNL_lokaal naar het venster: index.html, sw.js,
+   manifest.webmanifest, LEESMIJ.txt, TESTEN_OP_TELEFOON.txt en de mappen icons en img.
+   Let op: upload de inhoud van de map, niet de map zelf. Anders staat index.html een niveau te diep
+   en werkt de link niet.
+5. Klik onderaan op "Commit changes".
+6. Ga naar "Settings" > "Pages". Bij "Source" kies je "Deploy from a branch". Bij "Branch" kies je
+   "main" en bij de map "/ (root)". Klik op "Save".
+7. Wacht een à twee minuten. Bovenaan de Pages-instellingen staat dan de link, meestal:
+   https://JOUWGEBRUIKERSNAAM.github.io/tttrainernl/
+8. Open die link op je telefoon.
+
+Bij elke nieuwe versie: upload de nieuwe bestanden opnieuw. Bestaande bestanden worden vervangen.
+De telefoon haalt de nieuwe versie op zodra je hem online opent.
+Let op: de code van de app is dan voor iedereen met de link zichtbaar. Er staan geen persoonsgegevens
+in de code; je planning staat alleen op je eigen apparaat.
+
+C. OP HET BEGINSCHERM ZETTEN (na B)
+- iPhone (Safari): open de link in Safari, tik op het deelicoon (vierkantje met pijl omhoog) en kies
+  "Zet op beginscherm".
+- Android (Chrome): tik op de drie puntjes rechtsboven en kies "App installeren" of
+  "Toevoegen aan startscherm".
+Open de app daarna vanaf het beginscherm. Dan zie je geen adresbalk, net als bij een echte app.
+
+D. CHECKLIST: DIT WIL IK GRAAG GETEST HEBBEN
+Doe dit in deze volgorde. Noteer per punt "werkt" of "werkt niet", en bij "werkt niet" wat je zag.
+
+1. Logo: staat het TTTrainerNL-logo bovenaan, en het TTV Belcrum-logo rechts?
+2. Excel importeren: beheerder > Gegevens > Excel importeren. Klopt de controle?
+3. Rollen: wissel tussen Trainer en Beheerder. Zie je de juiste menu's?
+4. Jaarplanning: zie je alle 12 maanden en de weken? Zijn vakanties oranje?
+5. Vakantie toevoegen: beheerder > Vakanties. Worden de weken vrij? Wordt een overlap geweigerd?
+6. Kernoefeningen: zoek op een naam. Voeg een afgeleide oefening toe en koppel die aan een tweede kernoefening.
+7. Databank: open hem als trainer en als beheerder. Zie je de oefeningen per categorie?
+8. Week bewerken: kies een kernoefening, vink oefeningen aan en sla op. Klopt het dashboard van de trainer?
+9. Back-up: download een back-up. Mail het bestand naar jezelf en zet het terug in de app.
+10. Excel-export: download de planning en open het bestand op je telefoon.
+11. Offline: zet de vliegtuigmodus aan, sluit de app helemaal af en open hem vanaf het beginscherm.
+    Laadt hij? Zijn je gegevens er nog?
+12. Terugknop (Android): gaat die naar het vorige scherm, of sluit de app meteen?
+13. Draaien: draai de telefoon naar liggend. Blijft alles leesbaar?
+14. Tikken: kun je alle knoppen goed raken, zonder per ongeluk de verkeerde te kiezen?
+15. Publiceren: beheerder > Publiceren > "Publiceer deze versie". Ziet een trainer nu die versie?
+16. Trainers: download de versie voor trainers, en laad die op een tweede apparaat via
+    "Planning van de beheerder". Zie je alleen de gepubliceerde planning, zonder concept?
+
+E. WAT MEESTUREN ALS IETS NIET WERKT
+- Wat deed je (stap voor stap)?
+- Welke telefoon en welke versie van iOS of Android?
+- Welke browser (Safari, Chrome)?
+- Een schermafbeelding. Bij het logo: zie je een lege witte kaart, of helemaal niets?
+
+Let op: je gegevens staan per apparaat. Een wijziging op je computer zie je pas op je telefoon
+na een back-up en terugzetten.

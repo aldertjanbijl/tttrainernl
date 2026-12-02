@@ -1,0 +1,173 @@
+TTTrainerNL - prototype versie 0.17
+
+WAT DE APP IS
+Een planning voor trainers van TTV Belcrum. De app werkt op de computer en op de telefoon.
+Je gegevens staan op het apparaat waarop je werkt. Ze worden niet automatisch gedeeld tussen
+apparaten; dat doe je met een back-up (zie hieronder).
+
+OP DE COMPUTER
+1. Pak het ZIP-bestand uit.
+2. Dubbelklik in de map TTTrainerNL_lokaal op index.html.
+   (Dan werkt de app zonder offline-functie. Die werkt pas via internet, zie hieronder.)
+
+OP DE TELEFOON
+De app moet eenmaal via internet geopend worden. Daarvoor zet je de map online, bijvoorbeeld
+via GitHub Pages of Netlify. Daarna:
+1. Open de link in Chrome (Android) of Safari (iPhone).
+2. Zet de app op je beginscherm: zie Gegevens > "Op je telefoon zetten".
+3. Daarna werkt de app ook zonder internet. Nieuwe versies haalt hij op zodra je weer online bent.
+
+PLANNING OVERZETTEN NAAR EEN ANDER APPARAAT
+1. Op het apparaat met de planning: beheerder > Gegevens > "Back-up downloaden".
+2. Stuur het .json-bestand naar het andere apparaat (bijvoorbeeld per e-mail).
+3. Op het andere apparaat: beheerder > Gegevens > "Back-up terugzetten".
+
+PLANNING IN EXCEL
+- Importeren: beheerder > Gegevens > "Excel importeren". Je ziet eerst een controle met
+  aandachtspunten. Pas na bevestigen wordt de planning vervangen.
+- Exporteren: beheerder > Gegevens > "Planning naar Excel". Het bestand heeft dezelfde tabbladen,
+  dus je kunt het aanpassen en weer importeren.
+
+LET OP
+- Maak regelmatig een back-up. Gegevens in de browser kunnen verdwijnen als je browsergegevens wist.
+- De rolkeuze (Trainer / Beheerder) is nog geen beveiliging. Dat komt bij de online versie.
+- "Publiceren" en "Versiegeschiedenis" zijn nog onderdelen in opbouw.
+
+VERSIE 0.17
+- Oefening toevoegen: het formulier heeft geen velden meer voor niveau en materiaal.
+  Duur blijft staan; die komt later terug.
+- Excel: het tabblad Afgeleide oefeningen heeft geen kolommen meer voor niveau en materiaal.
+
+NOG TE DOEN (onthouden voor later)
+- Een functie om een oefening in één keer toe te wijzen aan alle kernoefeningen.
+- Duur van oefeningen nog eens bekijken: die kan per gebruik verschillen.
+
+VERSIE 0.16
+- Kernoefeningen zijn vast: de 9 uit de Excel. Er is geen knop meer om een kernoefening toe te voegen.
+  Onder Kernoefeningen zie je per kernoefening welke oefeningen erbij horen.
+- Oefeningen toevoegen: Databank > "Oefening toevoegen". Daarna vink je aan bij welke kernoefeningen
+  de oefening hoort. Eén oefening kan bij meerdere kernoefeningen horen.
+- Trainers zien de planning altijd: dashboard, themaplanning en jaarplanning. Zolang er nog niets is
+  gepubliceerd, staat er bovenaan een melding. Zodra je publiceert, zien trainers die versie.
+
+VERSIE 0.15
+- Concept en publicatie. Je werkt in het concept. Trainers zien alleen de laatst gepubliceerde versie.
+  Publiceren: Beheerder > Publiceren, met een korte opmerking. Versiegeschiedenis toont alle versies;
+  een oude versie kun je als concept terugzetten.
+- Versiebestand voor trainers: Beheerder > Publiceren > "Download voor trainers". Dat bestand bevat alleen de
+  gepubliceerde versie: geen concept, geen namen van trainers. Een trainer laadt het op het dashboard
+  via "Planning van de beheerder".
+- Trainers hebben geen rechten om iets te wijzigen. Ze kunnen ook geen beheerderspagina openen.
+- Trainerslijst: alleen namen, geen e-mailadressen meer. Bestaande e-mailadressen worden verwijderd.
+- Opruimen: ongebruikte functies en stijlen verwijderd.
+- Afdrukken: op een week en op de jaarplanning staat een knop "Afdrukken". Bij afdrukken verdwijnen het menu en de knoppen.
+- Nieuw bestand: PRIVACYPROTOCOL.txt (concept; laat het beoordelen door de verantwoordelijke binnen de club).
+
+EIGEN DOMEINNAAM (later)
+1. Maak eerst een back-up in de app (Gegevens > Back-up downloaden).
+2. Koop de domeinnaam bij een registrar. Dat kost een paar euro per jaar.
+3. Bij GitHub: Settings > Pages > Custom domain: vul je domeinnaam in en sla op.
+4. Bij je domeinregistrar: maak een CNAME-record voor www die naar JOUWGEBRUIKERSNAAM.github.io wijst.
+   Een domein zonder www vraagt A-records; GitHub legt dat uit in de Pages-instellingen.
+5. Zet "Enforce HTTPS" aan zodra GitHub het toestaat.
+6. Let op: de app-gegevens staan per webadres. Na de verhuizing is de planning leeg. Zet daarom de back-up terug
+   op het nieuwe adres. Installeer de app op de telefoon opnieuw vanaf het nieuwe adres.
+
+VERSIE 0.14
+- Afgeleide oefeningen zijn een databank. Eén oefening kan bij meerdere kernoefeningen horen.
+  Je koppelt een bestaande oefening aan een kernoefening, of maakt een nieuwe aan en koppelt die direct.
+- Ontkoppelen haalt een oefening alleen bij die kernoefening weg; ze blijft in de databank.
+- Hernoemen van een afgeleide oefening past de trainingsopbouw van weken aan.
+- Verwijderen van een afgeleide oefening haalt haar uit de opbouw van weken.
+- Verwijderen van een kernoefening maakt haar afgeleide oefeningen niet meer gekoppeld, maar verwijdert ze niet.
+- Excel: het tabblad Afgeleide oefeningen heeft de kolom Kernoefeningen. Meerdere kernoefeningen
+  scheid je met "; ". Onbekende kernoefeningen worden gemeld.
+- Nieuw bestand: TESTEN_OP_TELEFOON.txt. Daarin staat hoe je de app op je telefoon test.
+
+VERSIE 0.13
+- Een trainingsweek heeft één kernoefening. Daaronder bouw je de training op per categorie
+  (warming-up, inspelen, voetenwerk, service en ontvangst, afsluiting of wedstrijdvorm), uit de
+  afgeleide oefeningen van die kernoefening.
+- Weekeditor: na het kiezen van de kernoefening kies je per categorie de oefeningen voor die week.
+  Wissel je van kernoefening, dan vervallen keuzes die niet bij de nieuwe kernoefening horen.
+  Een vrije of lege week kan geen opbouw hebben.
+- Trainer: het dashboard en de weekdetails tonen de gekozen opbouw per categorie.
+- Oefeningendatabank (nieuw tabblad voor trainers en beheerders): alle afgeleide oefeningen per
+  categorie, met de kernoefening waar ze bij horen. Zoeken werkt ook hier. Alleen de beheerder kan
+  bewerken.
+- Excel: het tabblad Jaarplanning heeft een kolom Opbouw, bijvoorbeeld
+  "Warming-up: Warm lopen | Inspeeloefeningen: Inspeelbal". Oefeningen die niet bij de kernoefening
+  horen, worden bij import gemeld en overgeslagen.
+
+VERSIE 0.12
+- Het model is aangepast: een kernoefening staat op zichzelf. De andere oefeningen (warming-up,
+  inspelen, voetenwerk, service en ontvangst, afsluiting of wedstrijdvorm) zijn afgeleide oefeningen
+  van één kernoefening. Ze krijgen een categorie en horen bij precies één kernoefening.
+- Oefeningenbibliotheek heet nu Kernoefeningen. Per kernoefening beheer je de afgeleide oefeningen,
+  gegroepeerd per categorie. Zoeken vindt ook afgeleide oefeningen.
+- De trainer ziet de kernoefening van zijn week, met de afgeleide oefeningen per categorie eronder.
+- Excel: het tabblad Kernoefeningen is weer zoals het was. Nieuw: het tabblad "Afgeleide oefeningen"
+  (kolommen: Kernoefening, Categorie, Oefening, Doel, Uitleg, Niveau, Materiaal, Duur).
+  Zonder dit tabblad blijven bestaande afgeleide oefeningen behouden, zolang hun kernoefening bestaat.
+  Bij een import die afgeleide oefeningen laat verdwijnen, krijg je eerst een waarschuwing.
+- Het TTTrainerNL-logo zit nu in de app zelf. Het hoeft niet meer als apart bestand geladen te worden.
+- De categorie op de kernoefening uit versie 0.11 is vervallen.
+
+VERSIE 0.11
+- Oefeningenbibliotheek: zoekveld (op naam, doel, uitleg, materiaal, niveau of categorie) en een
+  categoriefilter. De lijst past zich aan terwijl je typt.
+- Vijf categorieën: Warming-up, Inspeeloefeningen, Voetenwerkoefeningen, Service en ontvangst,
+  Afsluiting of wedstrijdvorm. Oefeningen zonder categorie staan onder "Nog niet ingedeeld".
+- Bij het kiezen van een kernoefening in de weekeditor zie je de oefeningen gegroepeerd per categorie.
+- Trainers zien de categorie bij de kernoefening van hun week.
+- Excel: het tabblad Kernoefeningen heeft een kolom Categorie (na de naam). Een onbekende categorie
+  wordt bij import gemeld en leeggemaakt.
+- De 9 oefeningen uit de bestaande Excel staan nog onder "Nog niet ingedeeld". Die kun je zelf indelen
+  in de bibliotheek.
+
+VERSIE 0.10 (verbeteringen, geen nieuwe functies)
+- Buiten het seizoen toont het dashboard voor trainers geen "actieve week" meer, maar een melding met de seizoensdatums.
+- Back-upherinnering op het beheerdersdashboard als je langer dan 14 dagen geen back-up hebt gemaakt.
+  Gegevens toont de datum van de laatste back-up en de laatste Excel-import.
+- De kop toont de seizoensnaam direct na een wijziging.
+- Nep-publicatiestatus en vaste versienummers vervangen door eerlijke tekst: publiceren komt met de online versie.
+- Een back-up met kapotte vakanties of oefeningen wordt gecontroleerd of geweigerd.
+
+VERSIE 0.9
+- Nieuw beheeronderdeel "Oefeningen": een oefeningenbibliotheek. Per oefening: naam, doel, uitleg,
+  niveau, materiaal en duur. Nieuwe oefeningen toevoegen, bewerken en verwijderen.
+- Trainers zien de details van de kernoefening bij hun week (dashboard en weekdetail).
+- Een oefening die in een week gebruikt wordt, kun je niet verwijderen; je haalt haar eerst uit die weken.
+  Hernoemen van een oefening past de weken automatisch aan.
+- Excel: het tabblad Kernoefeningen heeft nu extra kolommen (Doel, Uitleg, Niveau, Materiaal, Duur).
+  Oude Excel-bestanden met alleen namen werken nog steeds; de details zijn dan leeg.
+- Oude back-ups met alleen een lijst met namen worden automatisch omgezet.
+
+VERSIE 0.8
+- Nieuw beheeronderdeel "Vakanties": periodes toevoegen en verwijderen. Weken die (deels) in een
+  vakantie vallen, worden overal als vrij getoond, met de naam van de vakantie. Trainers zien dan
+  "Geen training" op het dashboard. Vakanties mogen elkaar niet overlappen.
+- Een losse week zonder training: zet de status op Vrij via "Week bewerken".
+- Jaaroverzicht: alle 12 maanden en 48 weken in een oogopslag, met kleuren voor ingevuld,
+  vrij/vakantie en nog niet ingevuld. Tik op een week om die te openen.
+- Logo: TTTrainerNL in de kop, het TTV Belcrum-logo rechts. Het racketdeel is het app-icoon.
+- Excel-import: vakanties uit het tabblad Vakanties worden overgenomen. De waarschuwing "week staat
+  niet op Vrij" is verdwenen, omdat de app die weken nu zelf als vrij toont.
+- Als je een vakantie toevoegt over een week die al trainingsinhoud heeft, blijft die inhoud bewaard,
+  maar wordt de week niet getoond zolang de vakantie geldt. Je krijgt daar eerst een waarschuwing.
+
+VERSIE 0.7
+- Maandthema's: week en maand werden verkeerd gekoppeld (bijv. week 48 kreeg "Vrij thema" in plaats
+  van het novemberthema). Opgelost, ook in de jaarplanning. Subthema's staan nu ook bij de week.
+- Telefoon: beheermenu als horizontale balk, datums in leesbaar formaat (bijv. "30 nov 2026").
+- De Android-terugknop blijft binnen de app.
+- Offline werken via een service worker. Installeren op het beginscherm.
+- Planning naar Excel exporteren (met dezelfde tabbladen als de importeerbare Excel).
+- Vakanties uit de Excel zichtbaar in de jaarplanning.
+- "Vorige versie terugzetten" wisselt nu heen en weer.
+- Gegevens worden opgeslagen via een aparte laag (dbRead / dbWrite), zodat de online versie
+  alleen die laag hoeft te vervangen.
+
+VERSIE 0.6
+- Excel importeren met controle en aandachtspunten.
+- Back-up downloaden en terugzetten (.json).

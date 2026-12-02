@@ -1,0 +1,64 @@
+PRIVACYPROTOCOL TTTrainerNL (CONCEPT)
+
+Dit is een concept. Het is opgesteld om de werkwijze vast te leggen en moet worden beoordeeld
+door de verantwoordelijke binnen TTV Belcrum (bijvoorbeeld het bestuur of een privacy-contactpersoon).
+Dit concept is geen juridisch advies.
+
+1. DOEL
+TTTrainerNL is een hulpmiddel om de trainingsplanning van TTV Belcrum op te stellen en te delen.
+Persoonsgegevens worden alleen gebruikt om te weten wie trainer is.
+
+2. WELKE GEGEVENS
+- Namen van trainers (voornaam en achternaam). Er worden geen e-mailadressen, telefoonnummers
+  of adressen opgeslagen.
+- De planning: seizoen, weken, kernoefeningen, afgeleide oefeningen, vakanties en maandthema's.
+  Dit zijn geen persoonsgegevens.
+- Back-upbestanden en Excel-bestanden. Die kunnen de namen van trainers bevatten.
+
+3. WAAR STAAN DE GEGEVENS
+- In de browser van het apparaat van de beheerder, en in de back-up- en Excel-bestanden die de
+  beheerder zelf opslaat.
+- Er is geen server en geen account. De app stuurt geen gegevens naar een server.
+- Trainers ontvangen alleen de gepubliceerde versie als bestand. Dat bestand bevat geen concept,
+  geen namen van trainers en geen back-ups.
+
+4. WIE HEEFT TOEGANG
+- De beheerder: het concept, de namen van trainers, de back-ups en de versiegeschiedenis.
+- Trainers: alleen de gepubliceerde planning. Zij kunnen niets wijzigen.
+- De rolkeuze in de app (Trainer / Beheerder) is geen beveiliging. Wie het apparaat openmaakt,
+  kan van rol wisselen. Bewaar het apparaat daarom goed.
+
+5. BEWAARTERMIJN
+- Trainersnamen: zolang de trainer actief is. Als iemand stopt, verwijder je de naam.
+- Planning en back-ups: aan het eind van een seizoen verwijder je de oude back-ups, tenzij het
+  bestuur bewaren vraagt. Oude seizoenen kun je archiveren of verwijderen.
+
+6. BACK-UPS EN EXCEL-BESTANDEN
+- Bewaar back-ups alleen op een beveiligd apparaat of in een beveiligde map.
+- Stuur een back-up niet via een open kanaal zoals een groepsapp. Mail hem naar jezelf of breng hem
+  over met een USB-stick.
+- Gebruik een back-up niet langer dan nodig.
+
+7. RECHTEN VAN TRAINERS
+Een trainer mag vragen welke gegevens over hem of haar zijn opgeslagen, en mag vragen die te
+corrigeren of te verwijderen. Verzoeken worden door de beheerder binnen een redelijke termijn
+afgehandeld.
+
+8. BIJ VERLIES OF DIEFSTAL VAN EEN APPARAAT
+- Meld het aan het bestuur.
+- Beoordeel samen met het bestuur of een melding aan de Autoriteit Persoonsgegevens nodig is.
+- Verwijder de app-gegevens op het apparaat zodra dat kan.
+
+9. HOSTING EN EIGEN DOMEINNAAM
+- De app kan via een hostingdienst (bijvoorbeeld GitHub Pages) online staan. Die dienst verwerkt
+  bij een bezoek technische gegevens, zoals een IP-adres. Zie de privacyverklaring van die dienst.
+- Er worden geen cookies gebruikt en er is geen tracking.
+- Bij een eigen domeinnaam: gegevens staan per webadres in de browser. Maak eerst een back-up,
+  en zet die na de verhuizing terug op het nieuwe adres.
+
+10. ONLINE VERSIE (LATER)
+Voordat planningsgegevens online worden gedeeld met meerdere trainers, moet dit protocol opnieuw
+worden beoordeeld. Dan zijn er extra onderwerpen: inloggen, opslag binnen de EU, een
+verwerkersovereenkomst met de aanbieder van de dienst, en wie toegang krijgt.
+
+Versie 0.1 (concept), opgesteld bij versie 0.15 van TTTrainerNL.
