@@ -1,0 +1,598 @@
+{
+ "app": "TTTrainerNL",
+ "type": "planning",
+ "nr": 1,
+ "datum": "2026-12-02T10:17:15.036Z",
+ "opmerking": "Versie 1",
+ "snap": {
+  "season": {
+   "name": "2026–2027",
+   "start": "2026-08-24",
+   "end": "2027-07-25"
+  },
+  "weeks": [
+   {
+    "n": 35,
+    "start": "2026-08-24",
+    "end": "2026-08-30",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 36,
+    "start": "2026-08-31",
+    "end": "2026-09-06",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 37,
+    "start": "2026-09-07",
+    "end": "2026-09-13",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 38,
+    "start": "2026-09-14",
+    "end": "2026-09-20",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 39,
+    "start": "2026-09-21",
+    "end": "2026-09-27",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 40,
+    "start": "2026-09-28",
+    "end": "2026-10-04",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 41,
+    "start": "2026-10-05",
+    "end": "2026-10-11",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 42,
+    "start": "2026-10-12",
+    "end": "2026-10-18",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 43,
+    "start": "2026-10-19",
+    "end": "2026-10-25",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 44,
+    "start": "2026-10-26",
+    "end": "2026-11-01",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 45,
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 46,
+    "start": "2026-11-09",
+    "end": "2026-11-15",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 47,
+    "start": "2026-11-16",
+    "end": "2026-11-22",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 48,
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 49,
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 50,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 51,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 52,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 53,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 1,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 2,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 3,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 4,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 5,
+    "start": "2027-02-01",
+    "end": "2027-02-07",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 6,
+    "start": "2027-02-08",
+    "end": "2027-02-14",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 7,
+    "start": "2027-02-15",
+    "end": "2027-02-21",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 8,
+    "start": "2027-02-22",
+    "end": "2027-02-28",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 9,
+    "start": "2027-03-01",
+    "end": "2027-03-07",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 10,
+    "start": "2027-03-08",
+    "end": "2027-03-14",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 11,
+    "start": "2027-03-15",
+    "end": "2027-03-21",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 12,
+    "start": "2027-03-22",
+    "end": "2027-03-28",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 13,
+    "start": "2027-03-29",
+    "end": "2027-04-04",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 14,
+    "start": "2027-04-05",
+    "end": "2027-04-11",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 15,
+    "start": "2027-04-12",
+    "end": "2027-04-18",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 16,
+    "start": "2027-04-19",
+    "end": "2027-04-25",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 17,
+    "start": "2027-04-26",
+    "end": "2027-05-02",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 18,
+    "start": "2027-05-03",
+    "end": "2027-05-09",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 19,
+    "start": "2027-05-10",
+    "end": "2027-05-16",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 20,
+    "start": "2027-05-17",
+    "end": "2027-05-23",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 21,
+    "start": "2027-05-24",
+    "end": "2027-05-30",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 22,
+    "start": "2027-05-31",
+    "end": "2027-06-06",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 23,
+    "start": "2027-06-07",
+    "end": "2027-06-13",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 24,
+    "start": "2027-06-14",
+    "end": "2027-06-20",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 25,
+    "start": "2027-06-21",
+    "end": "2027-06-27",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 26,
+    "start": "2027-06-28",
+    "end": "2027-07-04",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 27,
+    "start": "2027-07-05",
+    "end": "2027-07-11",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 28,
+    "start": "2027-07-12",
+    "end": "2027-07-18",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   },
+   {
+    "n": 29,
+    "start": "2027-07-19",
+    "end": "2027-07-25",
+    "status": "Leeg",
+    "exercise": "",
+    "task": "",
+    "note": ""
+   }
+  ],
+  "themes": [
+   {
+    "month": "Augustus",
+    "main": "Vastheid en voetenwerk",
+    "sub1": "Opstart seizoen",
+    "sub2": "Spelen van (regelmatige) oefeningen"
+   },
+   {
+    "month": "September",
+    "main": "Vastheid en voetenwerk",
+    "sub1": "Kleine verplaatsingen",
+    "sub2": "Grote verplaatsingen"
+   },
+   {
+    "month": "Oktober",
+    "main": "Spelen met spin",
+    "sub1": "Spelen van een opening",
+    "sub2": "Spelen van een overspin"
+   },
+   {
+    "month": "November",
+    "main": "Service en ontvangst",
+    "sub1": "Spelen van korte of lange service",
+    "sub2": "Actief terugspelen van ontvangst"
+   },
+   {
+    "month": "December",
+    "main": "Veranderen van richting",
+    "sub1": "Spelen van parallel na diagonaal",
+    "sub2": "Spelen van hoek-hoek"
+   },
+   {
+    "month": "Januari",
+    "main": "Vastheid en voetenwerk",
+    "sub1": "Combinatie van grote en kleine verplaatsingen",
+    "sub2": "Bewegen naar en vanuit een omloopbal"
+   },
+   {
+    "month": "Februari",
+    "main": "Spelen met spin",
+    "sub1": "Spelen van een opening",
+    "sub2": "Spelen van een overspin"
+   },
+   {
+    "month": "Maart",
+    "main": "Service en ontvangst",
+    "sub1": "Spelen van korte of half lange service",
+    "sub2": "Keuze maken bij ontvangst"
+   },
+   {
+    "month": "April",
+    "main": "Veranderen van richting",
+    "sub1": "Spelen van parallel na diagonaal",
+    "sub2": "Spelen van hoek-hoek"
+   },
+   {
+    "month": "Mei",
+    "main": "Spelen met variatie",
+    "sub1": "Wisselen in effect, snelheid en plaatsing",
+    "sub2": "Variatie met service en ontvangst"
+   },
+   {
+    "month": "Juni",
+    "main": "Vrij thema",
+    "sub1": "",
+    "sub2": ""
+   },
+   {
+    "month": "Juli",
+    "main": "Vrij thema",
+    "sub1": "",
+    "sub2": ""
+   }
+  ],
+  "holidays": [],
+  "exercises": [
+   {
+    "name": "KS ¾FH of HLS naar BHvl",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "KS ¾FH of HLS naar FHvl",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "KS ¾BH of HLS naar BHvl",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "KS ¾BH of HLS naar FHvl",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "KS midvl of LS",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "KS hele tafel of LS",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "HLS ¾BH of KS FHvl",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "HLS ¾FH of KS BHvl",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   },
+   {
+    "name": "HLS hele tafel of KS",
+    "doel": "",
+    "uitleg": "",
+    "niveau": "",
+    "materiaal": "",
+    "duur": ""
+   }
+  ],
+  "afgeleid": []
+ }
+}
