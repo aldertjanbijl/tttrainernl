@@ -54,9 +54,8 @@ Doe dit in deze volgorde. Noteer per punt "werkt" of "werkt niet", en bij "werkt
 12. Terugknop (Android): gaat die naar het vorige scherm, of sluit de app meteen?
 13. Draaien: draai de telefoon naar liggend. Blijft alles leesbaar?
 14. Tikken: kun je alle knoppen goed raken, zonder per ongeluk de verkeerde te kiezen?
-15. Publiceren: beheerder > Publiceren > "Publiceer deze versie". Ziet een trainer nu die versie?
-16. Trainers: download de versie voor trainers. Laad die als beheerder op een tweede apparaat via
-    Gegevens > "Planning laden voor een trainer". Zie je daarna alleen de gepubliceerde planning, zonder concept?
+15. Publiceren: beheerder > Publiceren > "Publiceer deze versie". Download planning.json, upload dat naar GitHub.
+16. Trainer: open de link op een tweede apparaat zonder wachtwoord. Zie je de gepubliceerde planning?
 
 E. WAT MEESTUREN ALS IETS NIET WERKT
 - Wat deed je (stap voor stap)?

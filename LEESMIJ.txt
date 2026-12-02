@@ -1,4 +1,4 @@
-TTTrainerNL - prototype versie 0.19
+TTTrainerNL - prototype versie 0.20
 
 WAT DE APP IS
 Een planning voor trainers van TTV Belcrum. De app werkt op de computer en op de telefoon.
@@ -32,6 +32,14 @@ LET OP
 - Maak regelmatig een back-up. Gegevens in de browser kunnen verdwijnen als je browsergegevens wist.
 - De rolkeuze (Trainer / Beheerder) is nog geen beveiliging. Dat komt bij de online versie.
 - "Publiceren" en "Versiegeschiedenis" zijn nog onderdelen in opbouw.
+
+VERSIE 0.20: TRAINERS ZONDER WACHTWOORD
+- Trainers openen de link en zien direct de gepubliceerde planning. Geen wachtwoord nodig.
+- Alleen de beheerder heeft een wachtwoord: op het beheerdersapparaat, onder knop "Beheerder" in het scherm.
+- Publiceren: Beheerder > Publiceren > "Publiceer deze versie". De app downloadt het bestand planning.json.
+  Upload dat naar GitHub, op dezelfde plek als index.html, en vervang het oude bestand.
+- De planning is openbaar: wie de link heeft, kan de weken, oefeningen en vakanties lezen. Namen van trainers
+  en het concept blijven op het apparaat van de beheerder.
 
 VERSIE 0.19: TRAINERS OP GITHUB, MET WACHTWOORD
 - De gepubliceerde planning staat versleuteld in het bestand planning.enc.json. Zonder het trainerwachtwoord
